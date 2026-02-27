@@ -1,0 +1,11 @@
+{
+  "source_username": "thefliptoons",
+  "target_username": "salmeer772",
+  "target_password": "786Welcome@$!",
+  "check_interval_minutes": 60,
+  "add_attribution": false,
+  "attribution_text": "",
+  "max_videos_per_run": 30,
+  "auto_upload": true,
+  "shuffle_videos": true
+}
